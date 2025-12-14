@@ -69,7 +69,10 @@ const bootstrap = () => {
             if(msg.web_app_data?.data) {
                 try{
                     const data = JSON.parse(msg.web_app_data?.data);
-                    await bot.sendMessage(chatId,  "Bizni tanlaganingiz uchun raxmat, Siz sotib olgan kurslar ro'yxati");
+                    await bot.sendMessage(
+                        chatId,
+                          "Bizni tanlaganingiz uchun raxmat, Siz sotib olgan kurslar ro'yxati"
+                        );
                 
 
                 for (item of data) {
@@ -113,7 +116,8 @@ app.post("/web_data", async (req, res) => {
             id: queryID,
             title:"Muvafaqiyatli xarid qildingiz",
             input_message_content: {
-                message_text: `Xaridingiz uchun raxmat, siz ${products.reduce((a, c) => a + c.price * c.quantity, 0)
+                message_text: `Xaridingiz uchun raxmat, siz ${products.
+                    reduce((a, c) => a + c.price * c.quantity, 0)
                         .toLocaleString("en-us",
                             {
                             style: "currency",
