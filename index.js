@@ -132,6 +132,6 @@ app.post("/web_data", async (req, res) => {
 app.listen(process.env.PORT || 8000, 
         app.listen(PORT, () => {
             console.log("Server Started",
-                PORT)
+                PORT);
         })
 );
