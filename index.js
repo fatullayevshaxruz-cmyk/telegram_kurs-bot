@@ -5,7 +5,7 @@ const cors = require('cors');
 
 const token = "8489083924:AAG4g9Ir2Ddvl72K9OmwhkL4elBpfVb46_A";
 
-const bot = new TelegramBot(token , {polling: true});
+const bot = new TelegramBot(process.env.BOT_TOKEN, {polling: true});
 const app = express();
 
 app.use(express.json());
